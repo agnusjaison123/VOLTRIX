@@ -1,0 +1,36 @@
+{
+    "project": "VOLTRIX",
+    "model_name": "HistGradientBoostingRegressor",
+    "prediction_task": "Five-minute-ahead cell voltage spread prediction",
+    "target": "future_cell_voltage_spread_5min",
+    "prediction_horizon": "5 minutes",
+    "selected_features": [
+        "cell_voltage_spread",
+        "U_Battery",
+        "cell_voltage_std",
+        "temperature_mean",
+        "temperature_min",
+        "temperature_max",
+        "temperature_spread"
+    ],
+    "best_parameters": {
+        "min_samples_leaf": 30,
+        "max_leaf_nodes": 20,
+        "max_iter": 150,
+        "learning_rate": 0.03,
+        "l2_regularization": 0.0
+    },
+    "validation_metrics": {
+        "MAE_V": 0.0006205340526827661,
+        "RMSE_V": 0.0007884585647001961
+    },
+    "test_metrics": {
+        "MAE_V": 0.0006737802405571895,
+        "RMSE_V": 0.0009095463332772581
+    },
+    "persistence_test_metrics": {
+        "MAE_V": 0.0004709253670783,
+        "RMSE_V": 0.0007927536804005168
+    },
+    "model_selection_note": "Best ML candidate among tested models. Persistence baseline performs better overall."
+}

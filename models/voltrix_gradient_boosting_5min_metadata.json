@@ -1,0 +1,52 @@
+{
+    "project": "VOLTRIX",
+    "model": "HistGradientBoostingRegressor",
+    "prediction_horizon_minutes": 5,
+    "target": "cell_voltage_spread",
+    "selected_features": [
+        "cell_voltage_spread",
+        "U_Battery",
+        "cell_voltage_std",
+        "temperature_mean",
+        "temperature_min",
+        "temperature_max",
+        "temperature_spread"
+    ],
+    "parameters": {
+        "categorical_features": "from_dtype",
+        "early_stopping": false,
+        "interaction_cst": null,
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": null,
+        "max_features": 1.0,
+        "max_iter": 150,
+        "max_leaf_nodes": 20,
+        "min_samples_leaf": 30,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 42,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+    },
+    "validation_metrics": {
+        "MAE_V": 0.000618,
+        "RMSE_V": 0.000783
+    },
+    "holdout_metrics": {
+        "MAE_V": 0.0006615798201988524,
+        "RMSE_V": 0.0008931967263781304
+    },
+    "persistence_holdout_metrics": {
+        "MAE_V": 0.00047209600080331973,
+        "RMSE_V": 0.0007971688159704556
+    },
+    "status": "Experimental ML candidate",
+    "note": "Persistence currently outperforms the ML model."
+}

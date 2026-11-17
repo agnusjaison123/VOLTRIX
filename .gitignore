@@ -157,6 +157,7 @@ activemq-data/
 .env.*
 .envrc
 .venv/
+.venv-1/
 env/
 venv/
 ENV/
@@ -229,3 +230,9 @@ __marimo__/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Raw dataset files over GitHub's 100 MB per-file limit
+/data/raw/field_data/*.csv
+!/data/raw/field_data/data_sys_25.csv
+!/data/raw/field_data/data_sys_26.csv
+!/data/raw/field_data/data_sys_28.csv

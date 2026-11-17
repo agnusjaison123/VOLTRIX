@@ -1,0 +1,68 @@
+VOLTRIX DATA CLEANING REPORT
+========================================
+Input file: c:\VOLTRIX\data\raw\field_data\data_sys_28.csv
+Output file: c:\VOLTRIX\data\interim\data_sys_28_cleaned.csv
+Original rows: 266067
+Original columns: 26
+Exact duplicates found: 137
+Exact duplicate rows removed: 137
+Final rows: 265930
+Final columns: 26
+Unparseable timestamps: 0
+Missing cells after cleaning: 0
+Remaining exact duplicates: 0
+
+Missing values by column:
+Timestamp        0
+U_Battery        0
+I_Battery        0
+SOC_Battery      0
+Temperature_1    0
+Temperature_2    0
+Temperature_3    0
+Temperature_4    0
+U_CR             0
+I_CR             0
+U_Cell_1         0
+I_CNV_Cell_1     0
+U_Cell_2         0
+I_CNV_Cell_2     0
+U_Cell_3         0
+I_CNV_Cell_3     0
+U_Cell_4         0
+I_CNV_Cell_4     0
+U_Cell_5         0
+I_CNV_Cell_5     0
+U_Cell_6         0
+I_CNV_Cell_6     0
+U_Cell_7         0
+I_CNV_Cell_7     0
+U_Cell_8         0
+I_CNV_Cell_8     0
+
+Numeric conversion failures:
+U_Battery        0
+I_Battery        0
+SOC_Battery      0
+Temperature_1    0
+Temperature_2    0
+Temperature_3    0
+Temperature_4    0
+U_CR             0
+I_CR             0
+U_Cell_1         0
+I_CNV_Cell_1     0
+U_Cell_2         0
+I_CNV_Cell_2     0
+U_Cell_3         0
+I_CNV_Cell_3     0
+U_Cell_4         0
+I_CNV_Cell_4     0
+U_Cell_5         0
+I_CNV_Cell_5     0
+U_Cell_6         0
+I_CNV_Cell_6     0
+U_Cell_7         0
+I_CNV_Cell_7     0
+U_Cell_8         0
+I_CNV_Cell_8     0
